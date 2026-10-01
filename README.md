@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@untitleduico](https://github.com/untitleduico) in [untitleduico/react](https://github.com/untitleduico/react).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 [![Untitled UI React](https://www.untitledui.com/react/untitled-ui-react-open-graph.jpg)](https://www.untitledui.com/react)
 
 # Untitled UI React
